@@ -1,0 +1,189 @@
+<html>
+
+<head>
+    <title>Redesigned Category Page</title>
+</head>
+<link rel="stylesheet" href="css/bootstrap.css">
+<link rel="stylesheet" href="customstyle.css">
+
+<body>
+    <div class="container mw-100" style="max-width: 1000px;">
+        <div class="row">
+            <div class="col-12">
+                <img src="res/landing_page_top.png" class="img-fluid" alt="">
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-12">
+                <nav aria-label="breadcrumb" class="mb-3">
+                    <ol class="breadcrumb" style="font-size: 18px;">
+                        <li class="breadcrumb-item"><a href="index.html"
+                                class="text-decoration-none text-secondary">二手市集</a></li>
+                        <li class="breadcrumb-item active text-dark" aria-current="page">攝影產品</li>
+                    </ol>
+                </nav>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-3" id="sidebar-container">
+                <!-- put side menu here -->
+            </div>
+            <div class="col-9">
+                <img src="res/category_page_main_A.png" alt="" class="img-fluid">
+                <div class="row">
+                    <div class="col">
+                        <img src="res/item_card.png" alt="" class="img-fluid">
+                    </div>
+                    <div class="col">
+                        <img src="res/item_card.png" alt="" class="img-fluid">
+                    </div>
+                    <div class="col">
+                        <img src="res/item_card.png" alt="" class="img-fluid">
+                    </div>
+                    <div class="col">
+                        <img src="res/item_card.png" alt="" class="img-fluid">
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col">
+                        <img src="res/item_card.png" alt="" class="img-fluid">
+                    </div>
+                    <div class="col">
+                        <img src="res/item_card.png" alt="" class="img-fluid">
+                    </div>
+                    <div class="col">
+                        <img src="res/item_card.png" alt="" class="img-fluid">
+                    </div>
+                    <div class="col">
+                        <img src="res/item_card.png" alt="" class="img-fluid">
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col">
+                        <img src="res/item_card.png" alt="" class="img-fluid">
+                    </div>
+                    <div class="col">
+                        <img src="res/item_card.png" alt="" class="img-fluid">
+                    </div>
+                    <div class="col">
+                        <img src="res/item_card.png" alt="" class="img-fluid">
+                    </div>
+                    <div class="col">
+                        <img src="res/item_card.png" alt="" class="img-fluid">
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col">
+                        <img src="res/item_card.png" alt="" class="img-fluid">
+                    </div>
+                    <div class="col">
+                        <img src="res/item_card.png" alt="" class="img-fluid">
+                    </div>
+                    <div class="col">
+                        <img src="res/item_card.png" alt="" class="img-fluid">
+                    </div>
+                    <div class="col">
+                        <img src="res/item_card.png" alt="" class="img-fluid">
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col">
+                        <img src="res/item_card.png" alt="" class="img-fluid">
+                    </div>
+                    <div class="col">
+                        <img src="res/item_card.png" alt="" class="img-fluid">
+                    </div>
+                    <div class="col">
+                        <img src="res/item_card.png" alt="" class="img-fluid">
+                    </div>
+                    <div class="col">
+                        <img src="res/item_card.png" alt="" class="img-fluid">
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col">
+                        <img src="res/item_card.png" alt="" class="img-fluid">
+                    </div>
+                    <div class="col">
+                        <img src="res/item_card.png" alt="" class="img-fluid">
+                    </div>
+                    <div class="col">
+                        <img src="res/item_card.png" alt="" class="img-fluid">
+                    </div>
+                    <div class="col">
+                        <img src="res/item_card.png" alt="" class="img-fluid">
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col">
+                        <img src="res/item_card.png" alt="" class="img-fluid">
+                    </div>
+                    <div class="col">
+                        <img src="res/item_card.png" alt="" class="img-fluid">
+                    </div>
+                    <div class="col">
+                        <img src="res/item_card.png" alt="" class="img-fluid">
+                    </div>
+                    <div class="col">
+                        <img src="res/item_card.png" alt="" class="img-fluid">
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col">
+                        <img src="res/item_card.png" alt="" class="img-fluid">
+                    </div>
+                    <div class="col">
+                        <img src="res/item_card.png" alt="" class="img-fluid">
+                    </div>
+                    <div class="col">
+                        <img src="res/item_card.png" alt="" class="img-fluid">
+                    </div>
+                    <div class="col">
+                        <img src="res/item_card.png" alt="" class="img-fluid">
+                    </div>
+                </div>
+                <img src="res/category_page_main_B.png" alt="" class="img-fluid">
+            </div>
+        </div>
+        <div class="row">
+            <img src="res/landing_page_bottom.png" alt="" class="img-fluid">
+        </div>
+    </div>
+    <script src="js/bootstrap.js" defer></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const sidebarContainer = document.getElementById('sidebar-container');
+
+            fetch('sidemenu.html')
+                .then(response => response.text())
+                .then(data => {
+                    // 1. Load the sidebar HTML
+                    sidebarContainer.innerHTML = data;
+
+                    // 2. Append the image immediately after the menu
+                    const extraImage = '<img src="res/category_page_side_B.png" alt="" class="img-fluid mt-3">';
+                    sidebarContainer.insertAdjacentHTML('beforeend', extraImage);
+
+                    // 3. Re-apply the link logic (if needed)
+                    const listItems = document.querySelectorAll('.sub-menu li');
+                    listItems.forEach(li => {
+                        if (!li.querySelector('a')) { // Check to avoid double-wrapping
+                            const text = li.innerHTML;
+                            li.innerHTML = `<a href="category.html" style="text-decoration:none; color:inherit; display:block;">${text}</a>`;
+                        }
+                    });
+                })
+                .catch(error => console.error('Error loading sidebar:', error));
+
+            const itemCards = document.querySelectorAll('img[src="res/item_card.png"]');
+            itemCards.forEach(img => {
+                const link = document.createElement('a');
+                link.href = 'item.html';
+                img.parentNode.insertBefore(link, img);
+                link.appendChild(img);
+            });
+        })
+    </script>
+</body>
+
+</html>

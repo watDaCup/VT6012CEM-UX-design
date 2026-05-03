@@ -1,0 +1,135 @@
+body {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    color: #4a4a4a;
+    margin: 20px;
+}
+
+.title {
+    color: #c85a32;
+    font-size: 24px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+/* Container for each category */
+details {
+    margin-bottom: 5px;
+}
+
+/* The clickable header */
+summary {
+    list-style: none;
+    /* Hide default arrow */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+summary::-webkit-details-marker {
+    display: none;
+    /* Hide default arrow for Safari */
+}
+
+/* Styling for the first active item */
+.active-title {
+    color: #c85a32;
+}
+
+/* Arrows */
+.arrow {
+    color: #ccc;
+    font-size: 14px;
+    font-weight: lighter;
+}
+
+/* The sub-menu list */
+.sub-menu {
+    padding-left: 50px;
+    list-style: none;
+    margin: 0;
+}
+
+.sub-menu li {
+    padding: 6px 0;
+    font-size: 16px;
+}
+
+/* Highlights the summary text orange when the tab is open */
+details[open] summary {
+    color: #c85a32;
+    font-weight: bold;
+}
+
+/* Specific logic for your arrow rotation */
+details[open] .arrow {
+    transform: rotate(90deg);
+    display: inline-block;
+    color: #c85a32; /* Optional: makes arrow orange too */
+}
+
+/* Adds the ">" prefix to open tabs as seen in your original UI */
+details[open] summary span:first-child::before {
+    content: "> ";
+    margin-right: 5px;
+}
+
+.sub-menu a {
+    text-decoration: none; /* Remove underline */
+    color: inherit;        /* Keep the text color from your existing styles */
+    display: block;        /* Make the whole line clickable */
+    width: 100%;
+}
+
+.sub-menu a:hover {
+    color: #c85a32;        /* Change color to orange on hover */
+}
+
+/* Custom breadcrumb styling */
+.breadcrumb-item + .breadcrumb-item::before {
+    content: ">" !important; /* Matches the arrow separator in the image */
+    color: #999;
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+.breadcrumb-item a {
+    color: #666;
+}
+
+.breadcrumb-item.active {
+    color: #333;
+}
+
+.carousel-item img {
+    height: 400px; /* Set your preferred height */
+    object-fit: scale-down; /* This prevents the image from looking stretched */
+}
+
+/* Container styling */
+.item-header {
+    border-bottom: 1px solid #eee; /* Adds the subtle line often found under these headers */
+    padding-bottom: 10px;
+}
+
+/* Left side text styling */
+.item-title {
+    font-size: 24px;
+    color: #4a4a4a;
+    font-weight: 400;
+}
+
+/* Right side "More" link styling */
+.more-link {
+    font-size: 18px;
+    color: #c85a32; /* Matches your orange theme */
+    font-weight: bold;
+}
+
+/* Ensures the double chevron looks correct */
+.more-link::after {
+    margin-left: 5px;
+}
